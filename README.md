@@ -46,16 +46,6 @@ The application uses PostgreSQL as its relational database.
 
 Configure your database connection in `src/main/resources/application.properties`:
 
-```properties
-spring.datasource.url=jdbc:postgresql://localhost:5432/gym_db
-spring.datasource.username=postgres
-spring.datasource.password=YOUR_PASSWORD
-
-spring.jpa.hibernate.ddl-auto=validate
-spring.jpa.show-sql=true
-spring.jpa.properties.hibernate.format_sql=true
-```
-
 **Important:**
 
 - Create the database `gym_db` before running the application.
