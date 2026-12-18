@@ -57,7 +57,7 @@ Configure your database connection in `src/main/resources/application.properties
 
 ### Prerequisites
 
-- Java 17 or later.
+- Java 21.
 - PostgreSQL.
 - Maven.
 - Git.
