@@ -19,7 +19,7 @@ The system allows administrators to manage gym data, assign trainers to members,
 
 ## Technologies Used
 
-- **Java 17**
+- **Java 21**
 - **Spring Boot**
 - **Spring Web** – Building RESTful APIs.
 - **Spring Data JPA** – Database operations and ORM.
